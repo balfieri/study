@@ -3709,9 +3709,6 @@ peut-être que tu en as entendu parler?; tu en as peut-être entendu parler?
 a little at a time
 un peu à la fois; petit à petit
 
-ça suffit; ça suffit comme ça
-that's enough
-
 brick
 la brique
 
@@ -15083,7 +15080,7 @@ people are the same everywhere
 les gens sont les mêmes partout
 
 that's enough
-ça suffit comme ça
+ça suffit; ça suffit comme ça
 
 trunk
 le coffre
@@ -23580,3 +23577,6 @@ le compliment
 
 complement
 le complément
+
+that's it; there we go; all done
+ça y est!
