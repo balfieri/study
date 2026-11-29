@@ -5137,8 +5137,11 @@ je n’y arrive pas; je ne peux pas le faire
 I may not do it; I am unable to do it (before even trying)
 je ne peux pas le faire; il se peut que je ne le fasse pas
 
-will (noun); desire
-le volonté; le désir
+will (noun)
+le volonté
+
+desire
+le désir
 
 to kick
 donner un coup de pied
@@ -6943,9 +6946,6 @@ le croissant
 
 meat
 la viande
-
-flesh
-ila chair
 
 tuna
 le thon
