@@ -18424,7 +18424,7 @@ câlin; qui aime les câlins
 worker bee; worker
 l'ouvrier; l'ouvrière
 
-to reintegrate; to take back in
+to reintegrate; to take back in; to reinstate
 réintégrer
 
 even though i work a lot; no matter how much i work
@@ -23221,7 +23221,7 @@ casser les règles
 ground meat; minced meat
 la viande hachée
 
-fresh cream; heavy cream
+fresh cream; heavy cream; cultured cream
 la crème fraîche
 
 dense
@@ -23433,3 +23433,90 @@ la pilule contraceptive
 
 mandate; term (elected); postal order; money order; power of attorney; proxy; warrant
 le mandat
+
+more; more of
+davantage de
+
+to arrange; to dispose of
+disposer
+
+worrying; concerning; disturbing
+inquiétant
+
+public debt
+la dette publique
+
+it seems to me that; i think that
+il me semble que
+
+robbed; held up
+braqué
+
+naked; nude
+nu
+
+five-year term
+le quinquennat
+
+outdated; obsolete
+dépassé
+
+burrowing
+le renfermement
+
+to dismiss; to fire
+congédier
+
+done deal; accomplished fact
+le fait accompli
+
+faulty; defective
+défaillant; défectueux
+
+to gather; to bring together; to assemble
+rassembler; réunir; regrouper
+
+destitute; deprived
+démuni
+
+to raise; to lift; to note
+relever
+
+to restore; to re-establish
+rétablir
+
+powerlessness
+l'impuissance
+
+threatened
+menacé
+
+titled
+intitulé
+
+prow; bow
+la proue
+
+weekly
+l'hebdomadaire
+
+to conceal; to receive stolen goods; to harbour
+receler; recéler
+
+as little as possible
+le moins possible
+
+to fill up with
+faire le plein de
+
+he does that
+il fait ça
+
+note to self:
+note à moi-même:
+
+memoir
+les mémoires
+
+poop
+la caca
