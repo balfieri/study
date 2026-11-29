@@ -23575,3 +23575,8 @@ to be sore
 occult
 l'occulte
 
+compliment
+le compliment
+
+complement
+le complément
