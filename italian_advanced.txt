@@ -7441,7 +7441,7 @@ l'imbroglio
 to cheat (someone out of something); to fool; to deceive; to can
 ingannare; truffare
 
-to postpone; to delay; to hold off on
+to postpone; to delay; to hold off on; to table
 rimandare; rinviare; posporre
 
 handful; fistful
@@ -13867,7 +13867,7 @@ lo scrocco
 to scrounge; to mooch
 scroccare
 
-to engage; to open; strike up
+to engage; to open; to strike up
 intavolare
 
 launch; throw; launching; pitching
@@ -110996,3 +110996,6 @@ la crêpe salata
 
 to move forward; to go ahead
 dare avanti
+
+affordability; accessibility
+l'accessibilità economica; la convenienza del prezzo; l'abbordabilità
