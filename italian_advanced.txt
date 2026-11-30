@@ -46753,7 +46753,7 @@ l'autosufficienza
 grain (adjective); cereal (adjective)
 cerealicolo
 
-to learn to (do something)
+to learn to (do something); to learn how to (do something)
 imparare a (fare qualcosa)
 
 time span; time frame; period of time; lapse of time
@@ -111026,4 +111026,7 @@ l'Eurozona; la zona euro
 
 intensely; intently
 intesamente
+
+licensed guide
+la guida abilitata
 
