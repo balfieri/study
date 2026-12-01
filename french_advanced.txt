@@ -7510,7 +7510,7 @@ juste au-dessus de
 evolutionary scale
 l'échelle évolutive
 
-male
+male (noun)
 le mâle
 
 highly
@@ -23680,3 +23680,26 @@ l'attirance
 to be just (something)
 être juste (quelque chose)
 
+coat; fur
+le pelage
+
+to go to the table
+passer à table
+
+body hair
+le poil
+
+exactly; right on the dot
+pile poil
+
+fasting
+le jeûne
+
+scraping; clearing of the throat
+le raclement
+
+lights-out; curfew
+l'extinction des feux
+
+telephone number?
+le numéro de téléphone?
