@@ -17227,7 +17227,7 @@ la disparation
 to dwindle; to shrink; to lessen
 s'amenuiser
 
-to dwindle
+to dwindle; to decrease (intransitive)
 diminuer; s'amenuiser
 
 arduous
@@ -23718,4 +23718,7 @@ métastaser
 
 turkey stuffing
 la farce de dinde
+
+body fat
+la masse grasse
 
