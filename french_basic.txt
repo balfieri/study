@@ -4031,7 +4031,7 @@ text
 le texte
 
 at the same time
-au même temps; en même temps
+en même temps; au même temps
 
 at a time
 à la fois
