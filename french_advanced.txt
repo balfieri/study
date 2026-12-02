@@ -23730,3 +23730,6 @@ to stand; to be standing
 
 standing
 debout
+
+to come up; to emerge from the ground
+sortir de terre
