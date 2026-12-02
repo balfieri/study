@@ -4031,7 +4031,10 @@ text
 le texte
 
 at the same time
-en même temps
+au même temps; en même temps
+
+at a time
+à la fois
 
 landscape
 le paysage
