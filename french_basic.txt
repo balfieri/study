@@ -722,7 +722,7 @@ rent
 le loyer
 
 to take care of; to look after
-se occuper
+s'occuper de; prendre soin de
 
 that night
 nuit-là
