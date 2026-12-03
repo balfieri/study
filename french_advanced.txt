@@ -23805,3 +23805,10 @@ l'aviron
 
 to row
 ramer
+
+dark skin
+la peau foncée
+
+fair skin; light skin; pale skin
+la peau claire
+

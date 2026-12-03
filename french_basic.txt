@@ -3400,6 +3400,9 @@ peu importe?
 I think so
 je pense que oui
 
+I believe so
+je crois que oui
+
 what a relief!
 quel soulagement!
 
