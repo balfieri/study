@@ -105115,10 +105115,10 @@ a nice place to live
 un bel posto dove vivere
 
 to row; to paddle
-vogare
+vogare; remare
 
 rowing
-la voga
+la voga; il canottaggio; il remare
 
 oarsman
 il vogatore
@@ -111101,3 +111101,13 @@ ricalcare; copiare
 
 cheated; deceived
 imbrogliato; ingannato
+
+to vote for the left
+votare per la sinistra
+
+to vote for the right
+votare per la destra
+
+cost of living
+il costo della vita
+

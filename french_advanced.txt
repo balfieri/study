@@ -23796,3 +23796,12 @@ voter à gauche
 
 to vote for the right
 voter à droite
+
+tariff
+le tarif douanier
+
+rowing
+l'aviron
+
+to row
+ramer
