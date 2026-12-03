@@ -826,7 +826,7 @@ la dame
 suddenly
 soudain
 
-internship; work placement; training course
+internship; work placement; training course; workshop
 le stage
 
 story; history
@@ -13031,4 +13031,10 @@ amuse-toi bien!
 
 I'll take; I'm going to take; I'll have; I'm going to have
 je vais prendre
+
+to ask for directions
+demander son chemin
+
+to pay in cash
+payer en espèces
 
