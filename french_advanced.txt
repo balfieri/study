@@ -13150,6 +13150,9 @@ l'admiration
 payment
 le paiement
 
+payment sent
+le paiement transmis
+
 festival
 le festival
 

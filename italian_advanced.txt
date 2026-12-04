@@ -111153,3 +111153,6 @@ ripassare; rivedere; revisionare
 to eoin (somebody)
 unirsi a (qualcuno)
 
+payment sent
+il pagamento inviato
+
