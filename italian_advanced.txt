@@ -7297,9 +7297,6 @@ scoraggiarsi
 audition (film, TV, casting)
 il provino
 
-audition (general)
-l'audizione
-
 trantrum; fit; conniption
 la bizza; l'attacco d'ira
 
@@ -11256,9 +11253,6 @@ incrinare
 
 your whole life is in front of you
 tutta la tua vita è davanti a te
-
-reward
-la ricompensa
 
 reference; return
 il rimando
@@ -40690,7 +40684,7 @@ il bambino pensato
 checkmark; verification mark
 il segno di verifica; il segno di spunta
 
-to puncture; to pierce
+to puncture; to pierce; to make a hole
 bucare
 
 pierced
@@ -111116,3 +111110,46 @@ l'amido di mais
 
 light skin; fair skin
 la pelle chiara; la carnagione chiara
+
+renounced baptism; defrocked
+sbattezzato
+
+after-dinner time; after dinner
+il dopocena
+
+after-school program; after school
+il doposcuola
+
+to get angry; to lose one's temper
+innervosirsi
+
+to spread out; to extend
+stendersi; sparpagliarsi
+
+reward; prize
+la ricompensa
+
+fart
+la scoreggia
+
+to fart
+scoreggiare
+
+the deposit; the down payment
+la caparra
+
+valanga
+valanga
+
+audition; hearing
+l'audizione
+
+perimenopause
+la perimenopausa
+
+to revise; to review
+ripassare; rivedere; revisionare
+
+to eoin (somebody)
+unirsi a (qualcuno)
+
