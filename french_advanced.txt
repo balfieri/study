@@ -5884,9 +5884,6 @@ le grand mensonge
 to resort to violence
 avoir recours à la violence
 
-to claim; to pretend; to aspire
-prétendre
-
 to demand
 exiger
 
@@ -9223,7 +9220,7 @@ la panne
 absolutely hilarious
 hilarant absolu
 
-to claim; to aspire to
+to claim; to pretend to; to aspire to
 prétendre à
 
 paraplegic
@@ -23811,4 +23808,58 @@ la peau foncée
 
 fair skin; light skin; pale skin
 la peau claire
+
+straight line
+la ligne droite
+
+dé-baptized; having renounced baptism
+débaptisé
+
+after dinner
+l'après-dîner
+
+after-school program
+les activités périscolaires
+
+Post-It note
+le post-it
+
+to spread
+répandre
+
+to twist; to bend
+tordre
+
+briefly
+brièvement
+
+all of a sudden
+tout à coup
+
+reward
+la récompense
+
+to pierce; to make a hole in
+percer
+
+fart
+le pet
+
+no worries
+pas de soucis
+
+avalanche
+l'avalanche
+
+audition; hearing
+l'audition
+
+perimenopause
+la périménopause
+
+self-esteem
+l'estime de soi
+
+to join (somebody)
+se joindre à (quelqu'un)
 
