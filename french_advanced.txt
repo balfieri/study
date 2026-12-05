@@ -875,7 +875,7 @@ capsized
 chaviré
 
 charcuterie board
-assiette de charcuterie; plateau de charcuterie
+l'assiette de charcuterie; le plateau de charcuterie
 
 cutting board
 la planche à découper
@@ -6193,8 +6193,8 @@ rien de grave
 that concerns (something)
 qui concerne (quelque chose); concernant (quelque chose)
 
-protest
-la manifestation
+protest; demonstration
+la manifestation; la manif
 
 intoxicated
 ivre
@@ -14075,7 +14075,7 @@ mozzarella
 la mozzarella; la mozza
 
 apéritif
-l'apéritif
+l'apéritif; l'apéro
 
 pineapple
 l’ananas
@@ -23937,4 +23937,31 @@ la marée
 
 to kiss on the cheek
 faire la bise
+
+waiting room
+la salle d'attente
+
+hello again; hi again
+rebonjour
+
+to soak; to dip; to drench
+tremper
+
+slice of bread; toast
+la tartine
+
+main course; main dish
+le plat principal
+
+to mop up the sauce; to soak up the sauce
+saucer
+
+to toast (clink glasses)
+trinquer
+
+curse; malediction
+la malédiction
+
+cheese! (photo)
+ouistiti!
 
