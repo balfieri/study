@@ -4747,7 +4747,7 @@ le voilier
 wind
 le vent
 
-to exchange
+to exchange; to switch
 échanger
 
 line; tail; queue
