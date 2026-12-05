@@ -425,7 +425,7 @@ hello (phone)
 allô
 
 guy
-le gars
+le gars; le type
 
 bike
 le vélo
@@ -5234,7 +5234,7 @@ instead of (clause)
 au lieu que; au lieu que (+ subjonctif)
 
 instead,
-au lieu; sinon
+au lieu,; sinon,; à la place,
 
 rather; better yet; in fact; to the contrary
 plutôt; voire; en fait; au contraire
