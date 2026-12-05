@@ -5302,9 +5302,6 @@ la fin d'annêe
 reindeer
 le renne
 
-sleigh
-le traîneau
-
 this is used; this serves
 ce sert
 
@@ -17719,9 +17716,6 @@ les écarts de richesse
 overexploitation
 la surexploitation
 
-steel industry
-la sidérurgie
-
 sobriety
 la sobriété
 
@@ -23866,3 +23860,50 @@ l'estime de soi
 to join (somebody)
 se joindre à (quelqu'un)
 
+car ride
+le trajet en voiture
+
+sled push
+la poussée de traîneau
+
+sled pull
+la tirage de traîneau
+
+sled; sleigh
+le traîneau
+
+fold-down seat; jump seat
+le strapontin
+
+pouch; kit
+la trousse
+
+marker; felt-tip pen
+le marqueur
+
+model; mock-up
+la maquette
+
+match
+l'allumette
+
+to supervise; to oversee
+superviser
+
+to harshly criticize; to excoriate
+fustiger
+
+to make things go badly
+tourner mal
+
+iron and steel industry; steel industry
+la sidérurgie
+
+practical joke; prank
+la farce
+
+false statement; untrue assertion
+la fausse déclaration
+
+people think it's easy
+les gens pensent que c’est facile

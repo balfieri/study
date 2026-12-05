@@ -55255,7 +55255,7 @@ la foratura
 discomfort
 la scomodità
 
-sketch
+sketch; mock-up
 il bozzetto
 
 caulked
@@ -111156,3 +111156,35 @@ unirsi a (qualcuno)
 payment sent
 il pagamento inviato
 
+business name; company name; corporate name
+la ragione sociale
+
+sled push
+la spinta del traino della slitta
+
+sled pull
+la tirata del traino della slitta
+
+folding seat; jump seat
+lo strapuntino
+
+match
+il fiammifero
+
+to excoriate; to criticize harshly
+vituperare; criticare aspramente
+
+to make things difficult; to put someone in a bad situation
+mettere male; mettere nei guai; mettere in difficoltà
+
+steel industry; iron and steel industry
+la siderurgia
+
+prank
+lo scherzo; la burla
+
+false statement; untrue assertion
+l'affermazione falsa; la dichiarazione falsa
+
+people think it’s easy
+la gente pensa che sia facile
