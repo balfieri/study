@@ -3928,7 +3928,7 @@ c'est bien vrai
 I share your opinion
 je partage ton avis
 
-meh
+meh; so-so; whatever
 bof
 
 I don't know much
@@ -6614,7 +6614,7 @@ le caissier
 to take some time for oneself
 se prendre du temps
 
-annoyed
+annoyed; irritated; edgy; overexcited
 énervé
 
 upset; distressed; shaken; overwhelmed
