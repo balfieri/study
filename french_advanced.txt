@@ -23908,8 +23908,8 @@ la fausse déclaration
 people think it's easy
 les gens pensent que c’est facile
 
-caregiver
-l'auxiliaire de vie; l'aide à domicile; l'aidant; l'aide-soignant; la personne qui prend soin d’un proche malade
+caregiver; healthcare worker
+l'auxiliaire de vie; l'aide à domicile; l'aidant; l'aide-soignant; le soignant
 
 to look forward to (something)
 attendre (quelque chose) avec impatience; avoir hâte de (quelque chose)
