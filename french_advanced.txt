@@ -24040,3 +24040,9 @@ le personne coincée
 unqualified
 non qualifié
 
+threshold; doorstep
+le seuil
+
+high threshold
+le seuil élevé
+

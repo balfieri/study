@@ -111218,3 +111218,7 @@ qualificato; competente; condizionato
 
 unqualified
 non qualificato; incompetente; incondizionato
+
+high threshold
+la soglia alta
+
