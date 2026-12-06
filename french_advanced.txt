@@ -24010,3 +24010,8 @@ impliquer de (faire quelque chose); consister à (faire quelque chose)
 pack; platoon; ball of yarn
 le peloton
 
+shot; executed by firing squad
+fusillé
+
+to shoot; to execute by firing squad
+fusiller
