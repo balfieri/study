@@ -24046,3 +24046,6 @@ le seuil
 high threshold
 le seuil élevé
 
+dormitory; hall of residence; residence hall
+la résidence universitaire
+

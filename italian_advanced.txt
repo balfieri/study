@@ -111222,3 +111222,6 @@ non qualificato; incompetente; incondizionato
 high threshold
 la soglia alta
 
+student dormitory; hall of residence; dormitory
+lo studentato
+
