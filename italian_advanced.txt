@@ -111362,3 +111362,10 @@ ti giro (qualcosa)
 
 sensitive issue
 la questione delicata; l'argomento delicato
+
+malpractice
+la negligenza professionale; la malasanità
+
+malpractice insurance
+l'assicurazione contro la malasanità; l'assicurazione per responsabilità professionale
+
