@@ -38783,7 +38783,7 @@ in service along the long
 in servizio lungo la lunga
 
 jagged; ragged
-frastagliato
+logoro; sbrindellato; irregolare; frastagliato
 
 to store; to stock; to store up
 immagazzinare
@@ -111320,4 +111320,13 @@ il disastro aereo
 
 interrupt me whenever you want
 interrompimi quando vuoi
+
+thriving; healthy; vigorous
+vegeto
+
+alive and well; alive and kicking
+vivo e vegeto
+
+vegetative state
+lo stato vegetativo
 

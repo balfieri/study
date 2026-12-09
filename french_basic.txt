@@ -331,7 +331,7 @@ l'accent circonflexe
 course
 le cours
 
-rather
+rather; instead
 plutôt
 
 letter
