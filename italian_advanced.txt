@@ -18364,7 +18364,7 @@ la legislazione
 institute; institution; estabilishment
 l'istituto
 
-known; famous; renowned
+known; well-known; famous; renowned
 noto
 
 system; ordering; order; arrangement
@@ -105111,7 +105111,7 @@ vogare; remare
 rowing
 la voga; il canottaggio; il remare
 
-oarsman
+oarsman; rower
 il vogatore
 
 thank you for your attention; thank you for the attention
@@ -111273,3 +111273,11 @@ cornificato; tradito
 to be passing through; to be passing by
 essere di passaggio
 
+ready or not, here I come!
+pronto o no, eccomi!
+
+stride
+il passo lungo; la falcata
+
+to stride
+camminare a grandi passi
