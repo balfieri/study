@@ -3307,7 +3307,7 @@ le tiroir
 wool
 la laine
 
-well-being
+well-being; wellness
 le bien-être
 
 includes
@@ -24321,4 +24321,7 @@ se faire une raie en tirant les cheveux vers l’arrière
 
 master class; masterclass
 le cours de maître; la classe de maître
+
+Federal Aviation Administration (FAA)
+la direction générale de l’aviation civile américaine
 

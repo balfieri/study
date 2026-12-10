@@ -10915,7 +10915,7 @@ il premier in pectore
 to mess up
 scombinare; fare un pasticcio; combinare un pasticcio
 
-welfare; well-being; prosperity
+welfare; well-being; prosperity; wellness
 il benessere
 
 whatever you say; if you say so
@@ -111428,3 +111428,7 @@ farsi la riga tirando i capelli all'indietro
 
 master class; masterclass
 la masterclass
+
+Federal Aviation Administration (FAA)
+l'amministrazione federale dell'aviazione
+
