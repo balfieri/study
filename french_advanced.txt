@@ -3790,8 +3790,8 @@ accro
 preposition
 la préposition
 
-to overturn; to turn upside down; to stand upright; to upend
-renverser; retourner; mettre debout
+to overturn; to turn upside-down; to stand upright; to upend
+renverser; retourner; mettre debout; faire chavirer
 
 to hail a taxi
 héler un taxi
@@ -24295,3 +24295,5 @@ le glucide; l'hydrate de carbone
 to dye one's hair; to color one's hair
 se teindre les cheveux
 
+to capsize; to overturn
+chavirer
