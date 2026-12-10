@@ -13043,3 +13043,6 @@ payer en espèces
 
 it takes (time)
 ça prend (temps)
+
+who knows?
+qui le sait?
