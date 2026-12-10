@@ -111369,3 +111369,6 @@ la negligenza professionale; la malasanità
 malpractice insurance
 l'assicurazione contro la malasanità; l'assicurazione per responsabilità professionale
 
+from here until then; between now and then
+da qui ad allora
+
