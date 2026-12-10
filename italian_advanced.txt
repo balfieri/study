@@ -111372,3 +111372,6 @@ l'assicurazione contro la malasanità; l'assicurazione per responsabilità profe
 from here until then; between now and then
 da qui ad allora
 
+100% utilization
+l'utilizzazione al 100%; l'uso al 100%
+

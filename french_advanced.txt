@@ -9760,7 +9760,7 @@ vivre sous la tente
 bank transfer; wire transfer
 le virement bancaire
 
-to boost
+to boost; to stimulate
 stimuler; promouvoir; donner un coup de pouce
 
 is it just me, or
@@ -24237,3 +24237,7 @@ inacceptable; inadmissible; dépasser les bornes
 
 between now and then
 d’ici là
+
+100% utilization
+100% d’utilisation
+
