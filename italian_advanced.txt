@@ -111432,3 +111432,6 @@ la masterclass
 Federal Aviation Administration (FAA)
 l'amministrazione federale dell'aviazione
 
+medical certificate
+il certificato medico
+
