@@ -472,7 +472,7 @@ il pernottamento
 cruise; voyage
 la crociera
 
-line (of text)
+line (text); part (hair)
 la riga
 
 sender
@@ -106099,7 +106099,7 @@ industrial engineering; management engineering
 l'ingegneria gestionale
 
 bank transfer made
-l'avenuto bonificio; il bonifico effettuato
+l'avenuto bonifico; il bonifico effettuato
 
 IBAN coordinates
 le coordinate IBAN
@@ -111414,3 +111414,14 @@ il burro chiarificato
 hand shower
 il doccino; la doccetta
 
+thank you so very much
+grazie mille di cuore
+
+to pay by wire transfer
+pagare tramite bonifico bancario
+
+to part one's hair
+farsi la riga
+
+to part one's hair straight back
+farsi la riga tirando i capelli all'indietro
