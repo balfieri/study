@@ -31910,7 +31910,7 @@ world championship
 il campionato mondiale
 
 competitive
-competitivo
+competitivo; agonistico
 
 to come from all over the world
 venire da tutto il mondo
@@ -33350,7 +33350,7 @@ unthinkable
 impensabile
 
 drinker
-il bevitore
+il bevitore; la bevitrice
 
 knowledge
 i saperi
@@ -35656,7 +35656,7 @@ immergersi in
 several minutes
 alcuni minuti
 
-to dye one's hair
+to dye one's hair; to color one's hair
 tingere i capelli
 
 gusty wind
@@ -54060,6 +54060,9 @@ l'introito
 
 starchy
 farinaceo
+
+starch; starchy food
+il farinaceo
 
 starchy foods
 gli alimenti amidacei
@@ -111374,4 +111377,37 @@ da qui ad allora
 
 100% utilization
 l'utilizzazione al 100%; l'uso al 100%
+
+on a daily basis
+ogni giorno; quotidianamente; giornalmente
+
+burn
+l’ustione
+
+scald; scalding
+la scottatura
+
+heaviness; weightiness
+la pesantezza
+
+to make fluid; to fluidify
+fluidificare
+
+key ingredient
+l'ingrediente chiave
+
+non-competitive
+non competitivo; non agonistico
+
+to bet on a fall; to force down the price
+giocare al ribasso
+
+to obtain an advantage
+ottenere un vantaggio
+
+to bet money
+scommettere soldi
+
+clarified butter
+il burro chiarificato
 
