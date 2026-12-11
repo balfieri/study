@@ -1,7 +1,7 @@
 locker
 le casier
 
-to sharpen; to trim
+to sharpen; to trim; to prune
 tailler
 
 jackolantern
@@ -24360,4 +24360,7 @@ le pincement
 
 oral fixation
 la fixation orale; l'obsession orale
+
+drinkable
+potable; buvable
 
