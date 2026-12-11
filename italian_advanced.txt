@@ -111491,3 +111491,7 @@ prezioso; pregiato; apprezzato
 
 loin; pork loin
 il lombo; la lonza; la lonza di maiale
+
+to let rest; to give a rest to
+far riposare; fare riposare
+

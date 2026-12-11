@@ -18346,7 +18346,7 @@ le bassin réfléchissant; le bassin de réflexion
 admirer
 l'admirateur
 
-to grind; to route (wood)
+to grind; to route (wood); to mill
 moudre
 
 moisture sensor
@@ -24417,3 +24417,12 @@ prisé; précieux; apprécié
 
 pork loin
 la longe de porc; le filet de porc; la carré de porc; l'échine de porc
+
+nutmeg
+la noix de muscade
+
+to let rest; to rest
+faire reposer
+
+dab of butter
+la noisette de beurre
