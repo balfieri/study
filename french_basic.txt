@@ -12936,6 +12936,9 @@ j'avais tort
 have a great evening
 passe une bonne soirée
 
+have a good evening
+bonne soirée
+
 to be in pain; to hurt; to have pain
 avoir mal
 
