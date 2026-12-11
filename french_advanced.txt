@@ -17104,7 +17104,7 @@ la dérogation budgétaire
 transposed; implemented (in law)
 transposé; repris; mis en œuvre
 
-to break (the limit); to go over (the limit); to overshoot
+to break (the limit); to go over (the limit); to overshoot; to cross the line; to cross a line
 dépasser; franchir la limite; sauter le plafond
 
 encryption
@@ -24334,3 +24334,17 @@ le régime cétogène; le régime céto
 olive tree
 l'olivier
 
+I miss you so much
+tu me manques tellement
+
+I'm really going to miss you
+tu vas vraiment me manquer
+
+infinitely; extremely
+infiniment
+
+to have feelings for (somebody)
+avoir des sentiments pour (quelqu'un)
+
+to have a hard time
+avoir du mal; en baver

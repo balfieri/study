@@ -1618,7 +1618,7 @@ distaccato; distante; scostante; riservato
 standoffish (purposely distant)
 distante; freddo
 
-to strain to; to struggle to; to labor to
+to strain to; to struggle to; to labor to; to have a hard time
 fare fatica a
 
 to work hard (struggling)
@@ -91973,7 +91973,7 @@ il volo di controllo simulato; la prova di controllo simulata
 rate of descent
 il tasso di discesa; la velocità di discesa
 
-to struggle trying to (do something)
+to struggle trying to (do something); to have a hard time (doing something)
 fare fatica a (fare qualcosa); sforzarsi di (fare qualcosa)
 
 side effects
@@ -111437,4 +111437,16 @@ il certificato medico
 
 keto diet
 la dieta chetogenica
+
+I miss you so much
+mi manchi tantissimo
+
+I'm really going to miss you
+mi mancherai davvero
+
+to have feelings for (someone)
+provare qualcosa per (qualcuno)
+
+to cross the line; to cross a line; to overstep the mark
+oltrepassare il limite
 
