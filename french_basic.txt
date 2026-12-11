@@ -3118,12 +3118,6 @@ moche
 ugly (formal, neutral)
 laid
 
-first
-premier
-
-third
-troisième
-
 organized
 organisé
 
@@ -6981,7 +6975,7 @@ tourist
 le touriste
 
 tasty; flavorful; savory
-savoureux
+savoureux; sapide; goûteux
 
 disgusting; icky; gross; revolting
 dégueulasse; écœurant
@@ -7111,12 +7105,6 @@ la pastèque
 
 raspberry
 la framboise
-
-red raspberry
-la framboise rouge
-
-black raspberry
-la framboise noire
 
 to threaten
 menacer
@@ -7418,8 +7406,14 @@ sept mille
 billion
 milliard
 
+first
+premier
+
 second
 deuxième
+
+third
+troisième
 
 fourth
 quatrième
@@ -7459,7 +7453,6 @@ le côté
 
 hip
 la hanche
-
 
 in the middle of
 au milieu de
