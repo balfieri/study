@@ -10206,9 +10206,6 @@ la belle vidéo
 sleeve; round
 la manche
 
-pair
-la paire
-
 complicated; tricky
 compliqué
 
@@ -10668,8 +10665,8 @@ trouvé
 groceries  
 les courses
 
-pair; couple  
-la paire; la couple
+pair
+la paire
 
 based  
 basé; fondé
