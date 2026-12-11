@@ -63209,9 +63209,6 @@ sfatato
 to lift; to lift oneself
 sollevarsi
 
-loin
-il lombo
-
 crackling
 la scrocchiarella
 
@@ -111489,3 +111486,8 @@ il culatello
 chocolate mousse
 la mousse al cioccolato
 
+prized
+prezioso; pregiato; apprezzato
+
+loin; pork loin
+il lombo; la lonza; la lonza di maiale
