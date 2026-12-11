@@ -9991,7 +9991,7 @@ la gravina
 to hook; to couple; to lock onto
 agganciare
 
-foam; froth
+foam; froth; mousse
 la spuma
 
 dispenser
@@ -111483,3 +111483,5 @@ l'ingenuità
 it’s advisable to; it’s better to; it's best to 
 conviene
 
+cured ham; culatello (bolognese)
+il culatello
