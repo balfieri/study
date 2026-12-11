@@ -24406,3 +24406,5 @@ mondain
 worldly possession; worldly possessions
 les biens matériels; les possessions matérielles
 
+it is better to; it's best to; you'd better; you should; it's advisable to
+il vaut mieux
