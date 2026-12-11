@@ -111471,3 +111471,6 @@ la stagione delle festività; il periodo natalizio
 progress made; progress achieved; advances made
 i progressi maturati
 
+chooser
+il selettore; il selezionatore; il decisore
+
