@@ -370,7 +370,7 @@ confondre
 long
 long
 
-quite; enough; fairly
+quite; enough; fairly; rather; pretty
 assez
 
 subject; topic
