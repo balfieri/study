@@ -24387,3 +24387,12 @@ le mendiant; la mendiante
 
 chooser
 le sélecteur; le décideur
+
+dinosaur
+le dinosaure; le dino
+
+to take (something) for granted
+considérer (quelque chose) comme acquis; prendre (quelque chose) pour acquis
+
+to not be able to afford to be (adjective)
+ne pouvoir pas se permettre d'être (adjectif)
