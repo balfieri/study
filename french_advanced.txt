@@ -11149,9 +11149,6 @@ habitable
 stationery shop; stationery store
 la papeterie
 
-stiff
-raide
-
 stiff back
 le dos raide
 
@@ -24469,3 +24466,23 @@ la légende; le mythe
 false friend
 le faux ami
 
+fitness
+la forme physique; la condition physique
+
+zone 2 run
+la course en zone 2
+
+to weather the storm
+surmonter la tempête; traverser la tempête
+
+non sequitur
+le non sequitur; le propos sans rapport
+
+steep hill
+la côte raide; la colline escarpée
+
+steep slope
+le pente raide
+
+stiff; straight; steep
+raide
