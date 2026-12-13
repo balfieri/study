@@ -111522,3 +111522,5 @@ la vita sonora
 zone 2 run
 la corsa in zona 2
 
+to make it into (place)
+riuscire a entrare in (posto)
