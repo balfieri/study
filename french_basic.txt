@@ -3514,9 +3514,6 @@ je ne me souviens pas
 I'm late again
 je suis en retard encore
 
-fault
-la faute
-
 it's not my fault
 ce n'est pas ma faute
 
@@ -9578,8 +9575,14 @@ le port
 to maintain; to keep up
 maintenir; entretenir
 
-fault; guilt; blame
-la faute; la culpabilité; la blâme
+fault
+la faute
+
+guilt
+la culpabilité
+
+blame
+la blâme
 
 step (walking); footstep
 le pas
