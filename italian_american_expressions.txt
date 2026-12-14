@@ -7381,7 +7381,7 @@ we're in business!
 siamo operativi!; siamo pronti a partire!
 
 sandbagger
-il furbetto; il falso inesperto; l'imbroglione; la persona chi gioca al ribasso per poi sorprendere; la persona che nasconde volutamente le proprie capacità per ottenere un vantaggio
+il furbetto; il falso principiante; il falso inesperto; l'imbroglione; la persona chi gioca al ribasso per poi sorprendere; la persona che nasconde volutamente le proprie capacità per ottenere un vantaggio
 
 he's a real character
 è un tipo veramente originale; è un vero personaggio
@@ -7394,3 +7394,7 @@ o mangi questa minestra o salti dalla finestra; chi accetta elemosine non può s
 
 my mouth is watering
 mi viene l'acquolina in bocca
+
+to fish for compliments
+cercare complimenti
+

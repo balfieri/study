@@ -76835,9 +76835,6 @@ il sistema di drenaggio
 to do a cannonball (pool)
 fare un tuffo a bomba
 
-to fish for compliments
-cercare complimenti
-
 she is not as beautiful as you
 lei non è bella come te
 
@@ -111554,4 +111551,16 @@ sognare di (qualcosa)
 
 (something) you plan to (do something)
 (qualcosa) che hai intenzione di (fare qualcosa)
+
+fluent
+fluente; scorrevole; corrente
+
+to head out to (place)
+andare a (luogo); dirigersi verso (luogo)
+
+do you remember me?
+ti ricordi di me?
+
+equanimity; composure
+l'equanimità; la serenità d’animo
 
