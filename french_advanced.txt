@@ -4519,9 +4519,6 @@ chiral
 molecular
 moléculaire
 
-nausea
-les nausées
-
 slap
 la claque
 
@@ -7774,7 +7771,7 @@ la procrastination
 frequency
 la fréquence
 
-any (flight) in the world
+any (something) in the world
 n'importe quel (quelque chose) au monde
 
 by default
@@ -20627,7 +20624,7 @@ to limp along
 boîter; avancer péniblement
 
 gynecologist
-le gynécologue; la gynécologue
+le gynécologue; la gynécologue; le gynéco; la gynéco
 
 affiliate
 l'affilier; l'affilié
@@ -24495,4 +24492,40 @@ le chapon
 
 to (do something) without guilt
 (faire quelque chose) sans culpabilité
+
+to be willing to do anything; to be up for anything; to be ready for anything
+être prêt à tout
+
+to get pregnant
+tomber enceinte
+
+late period; missed period
+le retard de règles
+
+pregnancy test
+le test de grossesse
+
+blood test
+la prise de sang
+
+midwife
+la sage-femme
+
+blood pressure
+la pression artérielle
+
+identical twins
+les jumeaux identiques
+
+fraternal twins
+les faux jumeaux
+
+placenta
+le placenta
+
+to dream about (something)
+rêver de (quelque chose)
+
+(something) you plan to (do something)
+(quelque chose) que tu prévois de (faire quelque chose)
 

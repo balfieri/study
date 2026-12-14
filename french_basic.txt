@@ -3277,9 +3277,6 @@ le prix
 flower
 le fleur
 
-child
-l'enfant
-
 children; kids
 les enfants
 
@@ -5955,7 +5952,7 @@ knee
 le genou
 
 nausea
-la nausée
+la nausée; les nausées
 
 cough
 la toux
@@ -9452,8 +9449,14 @@ la technologie
 technical
 technique
 
-child; baby; infant
-l'enfant; le bébé; le nourrisson
+child
+l'enfant
+
+baby
+le bébé
+
+infant
+le nourrisson
 
 start; beginning
 le début
@@ -10369,9 +10372,6 @@ avant (quelque chose)
 
 present; gift; present tense
 le présent
-
-to be willing to do anything; to be up for anything
-être prêt à tout
 
 to get a degree
 obtenir un diplôme
