@@ -4505,7 +4505,7 @@ saint
 saint
 
 that said
-cela dit
+ceci dit; cela dit
 
 it's just
 c'est juste
