@@ -9074,7 +9074,7 @@ le bonbon; la friandise
 benefit
 le bénéfice
 
-gain; win
+gain; win; profit; earnings; benefit; victory
 le gain
 
 captain

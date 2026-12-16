@@ -24577,3 +24577,6 @@ la scène d'amour
 remigration; return migration
 la remigration; la migration de retour
 
+brain gain
+le gain de cerveaux; l'afflux de cerveaux
+
