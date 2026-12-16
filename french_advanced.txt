@@ -7234,7 +7234,7 @@ allons nous installer en Italie!
 striking; impactful; hard-hitting; percussive
 percutant
 
-enthusiastic
+enthusiastic; excited (non-sexual)
 enthousiaste
 
 world order
@@ -7780,10 +7780,13 @@ le système de ventilation
 to permeate
 imprégner la maison
 
-sourdough starter; yeast; leaven
-le levain
+starter; sourdough starter; prefermented dough
+le levain; la pâte préfermentée
 
-yeast
+sourdough
+le pain au levain
+
+yeast; leaven
 le levain; la levure
 
 to let the dough rise
@@ -20341,8 +20344,11 @@ le principal
 vice principal
 le vice-principal
 
-tinkering
-le bricolage; le bidouillage
+do-it-yourself; DIY
+le bricolage 
+
+tinkering; fiddling; tampering;
+le bidouillage
 
 padel tennis
 le tennis de padel
@@ -24658,3 +24664,8 @@ jouer d'un instrument de musique
 privilege
 le privilège
 
+compromised running
+la course sous contrainte
+
+under duress; under coercion
+sous contrainte

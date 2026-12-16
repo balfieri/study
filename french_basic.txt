@@ -11291,7 +11291,7 @@ faire les courses
 pop; soda; soft drink
 le soda; la boisson gazeuse
 
-moved
+moved; touched
 déménagé; ému
 
 to get along; to get along well; to see eye-to-eye
@@ -12966,7 +12966,7 @@ according to her
 selon elle
 
 to be excited about (something)
-être excité par (quelque chose); être emballé par (quelque chose)
+être enthousiaste par (quelque chose); être ému par (quelque chose); être excité par (quelque chose); être emballé par (quelque chose)
 
 I realize that
 je me rends compte que
