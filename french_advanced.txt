@@ -6805,8 +6805,8 @@ le parmesan
 fractured
 fracturée; fissurée
 
-it's been a long time; it's been ages
-ça fait longtemps; ça fait une éternité
+it's been ages
+ça fait une éternité
 
 anxiety
 l'anxiété; l'inquiétude
@@ -12378,9 +12378,6 @@ la croquette
 
 reputation to maintain
 la réputation à maintenir
-
-long time no see!
-ça fait longtemps!
 
 missile attack
 l'attaque de missiles
@@ -24662,10 +24659,19 @@ privilege
 le privilège
 
 compromised running
-la course sous contrainte
+la course dans des conditions difficiles; courir dans des conditions difficiles; la course sous contrainte
 
 under duress; under coercion
 sous contrainte
 
 kilt
 le kilt
+
+French spoken language; spoken French language
+la langue française parlée; le français oral
+
+under false pretenses
+sous de faux prétextes; sous un faux prétexte
+
+from now on; as of now; already
+d’ores et déjà
