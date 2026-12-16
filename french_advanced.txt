@@ -24580,3 +24580,6 @@ la remigration; la migration de retour
 brain gain
 le gain de cerveaux; l'afflux de cerveaux
 
+asylum; refuge
+l'asile; le refuge
+
