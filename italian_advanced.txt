@@ -40348,7 +40348,7 @@ il tempo del quiz
 indoor; indoors
 al chiuso
 
-outdoor; outdoors; in the open air
+outdoor; outdoors; in the open air; in the open
 all'aperto; a cielo aperto
 
 juggler
@@ -111629,3 +111629,9 @@ sotto falsi pretesti; con l'inganno
 
 from now; in advance
 fin d'ora
+
+interred; buried
+sepolto; inumato
+
+to expand one's mind
+ampliare la mente; espandere la mente
