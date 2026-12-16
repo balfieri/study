@@ -2893,9 +2893,6 @@ avouer; admettre
 ad; advertisement
 le pub
 
-chick; girl
-la meuf
-
 towards; to; with respect to
 envers
 
@@ -24564,4 +24561,19 @@ comme c'est triste!
 
 parchment paper
 le papier cuisson; le papier sulfurisé; le papier parchemin
+
+tap water
+l'eau du robinet
+
+to be working remotely; to be teleworking
+être en télétravail
+
+sex scene
+la scène de sexe
+
+love scene
+la scène d'amour
+
+remigration; return migration
+la remigration; la migration de retour
 

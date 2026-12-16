@@ -25307,7 +25307,7 @@ dilapidated; shabby; run-down
 malandato
 
 to work remotely
-lavorare da remoto
+lavorare da remoto; essere in telelavoro
 
 split
 spaccato
@@ -111575,3 +111575,10 @@ l'ingiuria
 
 how sad!; how sad that is!
 quanto è triste!
+
+sex scene
+la scena sessuale
+
+love scene
+la scena d'amore
+
