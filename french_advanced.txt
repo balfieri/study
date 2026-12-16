@@ -24654,3 +24654,7 @@ la course
 
 to play a musical instrument
 jouer d'un instrument de musique
+
+privilege
+le privilège
+
