@@ -7316,7 +7316,7 @@ speck of dust
 le grains de poussière
 
 to get worse; to worsen
-empirer
+empirer; s’aggraver
 
 texture
 la texture
@@ -22525,7 +22525,7 @@ le ragoût
 time signature
 le chiffrage de mesure
 
-from the beginning; right from the start
+from the beginning; right from the start; right from the beginning
 dès le début
 
 on paper
@@ -24709,3 +24709,17 @@ le haut de; le sommet de
 irreparable damage
 le dommage irréparable; les dégâts irréparables
 
+right away; from the outset
+d’emblée
+
+Mideast; Middle East
+le Moyen-Orient
+
+sabotage
+le sabotage
+
+inevitably
+inévitablement; inéluctablement
+
+to set boundaries; to set limits; to establish boundaries
+fixer des limites; poser des limites

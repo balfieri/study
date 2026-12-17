@@ -12718,7 +12718,7 @@ esimersi da
 flock; herd; pack (animals); pride (lions)
 il branco
 
-law; legislation; act
+regulations; legislation; law; act
 la normativa
 
 about-face; U-turn
@@ -111638,3 +111638,7 @@ ampliare la mente; espandere la mente
 
 irreparable damage
 il danno irreparabile
+
+to set limits; to set boundaries
+porre limiti
+
