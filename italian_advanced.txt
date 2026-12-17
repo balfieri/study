@@ -1901,7 +1901,7 @@ milestone (also used for a major album)
 la pietra miliare
 
 frost
-la brina
+la brina; la brinata
 
 dew
 la rugiada
@@ -111651,3 +111651,14 @@ la precarietà
 what is best?; what is worthwhile?
 cosa conviene?
 
+to nuance; to shade
+sfumare; dare sfumature
+
+inadvertently
+inavvertitamente; involontariamente
+
+inadvertent
+involontario; accidentale; non intenzionale
+
+first frost
+la prima gelata; la prima brinata

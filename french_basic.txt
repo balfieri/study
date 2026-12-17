@@ -2488,8 +2488,8 @@ compter; avoir d'importance
 supermarket
 le supermarché
 
-exhausted; sold out
-épuisé
+exhausted; sold out; worn out
+épuisé; exténué
 
 season
 la saison
