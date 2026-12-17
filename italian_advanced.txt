@@ -48967,9 +48967,6 @@ lo sgravo fiscale
 muggy heat
 il caldo afoso
 
-precariousness; job insecurity
-la precarietà
-
 evicted
 sfrattato
 
@@ -111644,4 +111641,13 @@ porre limiti
 
 to lift again; to raise again; to cheer up; to improve
 risollevare
+
+to the detriment of; at the expense of
+a scapito di
+
+precariousness; insecurity; uncertainty; job insecurity
+la precarietà
+
+what is best?; what is worthwhile?
+cosa conviene?
 
