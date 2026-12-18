@@ -12427,7 +12427,7 @@ la groppa
 pond; tin (the metal)
 lo stagno
 
-to smell; to sniff
+to sniff; to smell
 annusare
 
 to lure; to entice; to bait
@@ -111662,3 +111662,15 @@ involontario; accidentale; non intenzionale
 
 first frost
 la prima gelata; la prima brinata
+
+hair wash
+il lavaggio dei capelli
+
+to override a veto
+superare un veto
+
+I am afraid of enjoying it too much
+ho paura che mi piaccia troppo
+
+butt sniffing
+l'annusare il sedere

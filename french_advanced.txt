@@ -13744,8 +13744,11 @@ la participation; le capital; les parts sociales
 to lift; to raise; to cause; to stir up
 soulever
 
-to smell; to sense; to scent; to sniff
+to smell; to sense; to scent
 flairer
+
+to sniff; to snuffle
+renifler
 
 banknote; bank note; bill
 le billet de banque
@@ -24756,4 +24759,17 @@ le première givre; la première gelée blanche; le premier gel
 
 frost (ice)
 le givre; la gelée blanche; le gel
+
+
+hair wash; hair washing
+le lavage des cheveux; le shampooing
+
+to override a veto
+passer outre à un veto; annuler un veto
+
+I am afraid of enjoying it too much
+j’ai peur d’y prendre trop de plaisir
+
+I think it moved
+je crois que ça a bougé
 
