@@ -111716,3 +111716,7 @@ l'addestratore di cani
 
 horse whisperer
 l'addestratore di cavalli
+
+oral surgeon
+il chirurgo orale
+

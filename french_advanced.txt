@@ -24833,3 +24833,6 @@ le chuchoteur pour chevaux
 colloquial language; informal language
 le langage familier
 
+oral surgeon
+le chirurgien buccal
+
