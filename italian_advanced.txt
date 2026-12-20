@@ -27392,7 +27392,7 @@ punished
 punito
 
 composer
-il compositore
+il compositore; la compositrice
 
 to appreciate; to treasure
 apprezzare
@@ -47416,7 +47416,7 @@ il giorno afoso
 this makes you; it makes you
 questo fa di te
 
-to blush; to turn red
+to blush; to turn red; to redden
 arrossire
 
 to pack; to crowd; to fill
@@ -111674,3 +111674,45 @@ ho paura che mi piaccia troppo
 
 butt sniffing
 l'annusare il sedere
+
+competitive bodybuilder
+il bodybuilder competitivo
+
+soreness
+l'indolenzimento; il dolore muscolare
+
+decline; downfall
+la decadenza; la rovina
+
+to toil; to work hard
+faticare; sgobbare
+
+emphasis
+l'enfasi; la sottolineatura
+
+frustration; annoyance
+lo scazzo
+
+disfigurement; uglification
+l'imbruttimento
+
+sacking; devastation
+la devastazione; il saccheggio
+
+flaked; shelled
+sfogliato
+
+to part one's hair to the side
+pettinarsi con la riga di lato
+
+to part one's hair diagonally
+pettinarsi con la riga obliqua
+
+know that (something will happen)
+sapere che (succederà qualcosa)
+
+dog whisperer
+l'addestratore di cani
+
+horse whisperer
+l'addestratore di cavalli
