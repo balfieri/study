@@ -3187,7 +3187,7 @@ convenir très bien
 to stamp
 tamponner
 
-to blow; to exhale; to breathe hard; to blow out; to pant; to whisper
+to blow; to exhale; to breathe hard; to blow out; to pant
 souffler
 
 emperor
@@ -14086,9 +14086,6 @@ lors de
 screen
 l’écran
 
-test
-l’épreuve
-
 painter; house painter; decorator
 le peintre
 
@@ -24773,3 +24770,62 @@ j’ai peur d’y prendre trop de plaisir
 I think it moved
 je crois que ça a bougé
 
+the entire month of
+tout le mois de
+
+competitive bodybuilder
+le bodybuilder compétitif
+
+soreness
+les courbatures
+
+of genius; brilliant
+de génie
+
+to toil; to work hard
+trimer
+
+accustomed to (something); used to (something)
+habitué à (quelque chose)
+
+to give up; to renounce
+renoncer à
+
+row; fight; boredom
+la dispute; la bagarre; l’ennui
+
+to blush; to redden
+rougir
+
+ugliness; disfigurement
+l'enlaidissement
+
+sacking; devastation
+le saccage
+
+emergency landing
+l'atterrissage d’urgence
+
+to suck
+succhiare
+
+flaky; leafed through
+feuilleté
+
+to part one's hair to the side
+se faire une raie sur le côté
+
+to part one's hair diagonally
+se faire une raie en diagonale
+
+yes, please
+qui, s'il te plait; oui, s’il vous plaît
+
+whisperer
+le chuchoteur
+
+dog whisperer
+le chuchoteur pour chiens
+
+horse whisperer
+le chuchoteur pour chevaux
