@@ -150,9 +150,6 @@ quando un uomo spiega (qualcosa) che la donna già capisce meglio
 to nitpick
 pizzicare; stuzzicare
 
-to play it by ear
-suonare a orecchio; andare a orecchio
-
 it could have legs
 poteva funzionare
 
@@ -2347,7 +2344,7 @@ to pick (somebody's) brain
 chiedere il parere di (qualcuno); chiedere le idee di (qualcuno)
 
 to play it by ear
-improvvisare; decidere come affrontare una situazione man mano che si sviluppa
+suonare a orecchio; andare a orecchio; improvvisare; decidere come affrontare una situazione man mano che si sviluppa
 
 to stick one's neck out
 correre un rischio; mettersi in una posizione vulnerabile

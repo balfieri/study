@@ -35680,8 +35680,8 @@ l'alibi
 to prepare for the worst
 prepararsi al peggio
 
-but how
-ma come
+but how?; how come?
+ma come?
 
 clear; understood
 caputo
@@ -38638,7 +38638,7 @@ il mandorlato al cioccolato
 instant coffee
 il caffè solubile
 
-reimbursed
+reimbursed; refunded
 rimborsato
 
 monosyllabic
@@ -111728,4 +111728,16 @@ buona pausa!
 
 to sleep most of the day
 dormire per gran parte della giornata
+
+to give a gift
+fare un regalo; regalare
+
+Renaissance man
+l'uomo rinascimentale
+
+best of luck in the new year
+tanta fortuna per il nuovo anno
+
+thank you for your kind message
+grazie per il tuo gentile messaggio
 
