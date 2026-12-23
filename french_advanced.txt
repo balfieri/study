@@ -3784,7 +3784,7 @@ accro
 preposition
 la préposition
 
-to overturn; to turn upside-down; to stand upright; to upend
+to overturn; to overthrow; to turn upside-down; to stand upright; to upend
 renverser; retourner; mettre debout; faire chavirer
 
 to hail a taxi
@@ -9402,9 +9402,6 @@ le contrôle des passeports
 
 to divert
 détourner
-
-to overthrow
-renverser
 
 to overthrow the regime
 renverser le régime
@@ -24862,3 +24859,34 @@ merci pour ton gentil message
 
 I’m very lucky
 j’ai beaucoup de chance
+
+faire le vœu de; jurer de
+to vow to; to swear to
+
+to remove oneself; to take off
+s'enlever; ôter
+
+stress-free
+sans stress
+
+stress-free life
+la vie sans stress
+
+handstand
+le poirier; l'équilibre
+
+headstand
+le poirier; l'équilibre sur la tête
+
+underestimated
+sous-estimé
+
+overestimated
+surestimé
+
+polyamorous
+polyamoureux
+
+slimy
+visqueux; gluant
+

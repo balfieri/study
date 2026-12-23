@@ -7207,7 +7207,7 @@ perdere il ritmo
 unlikely event
 il caso improbabile; l'evento improbabile
 
-overrated; overhyped
+overrated; overhyped; overestimated
 sopravvalutato
 
 underground garage
@@ -84455,7 +84455,7 @@ all'intorno di
 hoppy air
 l'aria agitata
 
-underappreciated
+underappreciated; underestimated
 sottovalutato
 
 as (adjective) as they are
@@ -111740,4 +111740,25 @@ tanta fortuna per il nuovo anno
 
 thank you for your kind message
 grazie per il tuo gentile messaggio
+
+to vow to (do something)
+giurare di (fare qualcosa); fare voto di (fare qualcosa)
+
+stress-free
+senza stress
+
+stress-free life
+la vita senza stress
+
+handstand
+il verticale sulle mani
+
+headstand
+il verticale sulla testa
+
+polyamorous
+poliamoroso
+
+unknown; stranger
+lo sconosciuto
 
