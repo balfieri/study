@@ -111762,3 +111762,6 @@ poliamoroso
 unknown; stranger
 lo sconosciuto
 
+to digest; to stomach
+digerirsi
+
