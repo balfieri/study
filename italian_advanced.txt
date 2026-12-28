@@ -3751,9 +3751,6 @@ l'intesa
 to break it off
 troncare
 
-to intrude; to barge
-irrompere
-
 weird; eccentric
 bislacco
 
@@ -36966,9 +36963,6 @@ l'hacker
 
 formatting
 la formattazione
-
-display case
-la vetrina
 
 to devise a system
 ideare un sistema; escogitare un sistema
@@ -92123,9 +92117,6 @@ raggiungere un certo limite
 to walk the other way
 andare dall'altra parte
 
-storefront
-la vetrina; la facciata del negozio
-
 to dock; to moor
 attraccare
 
@@ -95504,9 +95495,6 @@ scoprire cosa sta succedendo
 boxing ring
 il ring da boxe; il quadrato
 
-skating rink
-la pista di pattinaggio
-
 laid out
 presentato; illustrato; esposto
 
@@ -97973,7 +97961,7 @@ farai tanta strada
 dance floor
 la pista di ballo
 
-resuscitated
+brought back to life; revived; resuscitated
 rianimato; resuscitato
 
 to undercut
@@ -111764,4 +111752,52 @@ lo sconosciuto
 
 to digest; to stomach
 digerirsi
+
+fir tree
+l'abete
+
+jewelry shop
+la gioielleria; la bigiotteria
+
+display case; storefront; shopfront
+la vetrina; la facciata del negozio
+
+I'm guessing that (something); I suppose that (something)
+immagino che (qualcosa); suppongo che (qualcosa)
+
+bodybuilding; weight training
+la muscolazione; l'allenamento con i pesi
+
+the 2000s; the aughts
+gli anni Duemila
+
+to disrupt; to interrupt
+interrompere; sconvolgere
+
+to intrude; to barge; to barge in; to break through; to burst in
+irrompere
+
+to integrate into; to fit into
+integrarsi in
+
+to fit into the family very well
+integrarsi molto bene nella famiglia
+
+ice rink; skating rink
+la pista di pattinaggio
+
+to reupholster
+rifoderare
+
+busy
+indaffarato
+
+work; things to do
+il daffare
+
+to busy oneself; to get busy
+darsi da fare; affaccendarsi
+
+same to you!; likewise!
+altrettanto!
 
