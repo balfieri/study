@@ -24976,3 +24976,6 @@ la rotonda
 
 we’ll meet directly
 on se voit directement
+
+ordering (act)
+l’ordonnancement

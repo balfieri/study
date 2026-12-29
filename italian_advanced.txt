@@ -101624,7 +101624,7 @@ il tanfo
 traffic policeman
 il vigile urbano
 
-crossbar; crosspiece; side street
+crossbar; crosspiece; side street; cross street
 la traversa
 
 to turn at the first right
@@ -111801,3 +111801,11 @@ darsi da fare; affaccendarsi
 same to you!; likewise!
 altrettanto!
 
+did not see that one coming!
+non me l’aspettavo!
+
+not me; neither do I
+io no; a me no
+
+we’ll meet there directly; let’s meet there
+ci vediamo direttamente
