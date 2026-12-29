@@ -3907,7 +3907,7 @@ la scrivania
 notebook
 il quaderno
 
-class (group of students)
+class (group of students); classroom
 la classe
 
 book
