@@ -13990,6 +13990,9 @@ mi sono redento
 mush
 la poltiglia; la pappa
 
+baby food; grub; mush
+la pappa
+
 to get through this
 superare tutto questo; riuscire a superarla
 
@@ -82064,7 +82067,7 @@ tipo (qualche quantità)
 guy
 il tipo
 
-gal
+gal; chick
 la tipa
 
 typical family
@@ -105270,9 +105273,6 @@ correre attraverso
 porridge
 la pappa d'avena
 
-baby food
-la pappa
-
 major upset; big surprise
 la grande sorpresa
 
@@ -111809,3 +111809,78 @@ io no; a me no
 
 we’ll meet there directly; let’s meet there
 ci vediamo direttamente
+
+ruler
+il righello
+
+pencil sharpener
+il temperino
+
+to catch; to grab
+acchiappare; prendere
+
+to grab; to steal; to pick up
+prendere; rubare; rimorchiare
+
+to be a mess; to be chaotic
+essere in disordine; essere un caos
+
+to be messy; to be in disorder
+essere disordinati; essere in disordine
+
+mess; chaos
+il casino; il disordine
+
+it’s a mess; it’s chaos
+è un casino; è un disastro
+
+I’m out of money
+non ho più soldi
+
+drunk
+ubriaco; sbronzo
+
+to have a crush on (someone)
+avere una cotta per (qualcuno)
+
+to have a crush
+avere una cotta
+
+I’m bored; I’m fed up
+mi annoio; mi sto rompendo
+
+disgusting; gross
+disgustoso; schifoso
+
+to have a date with (someone)
+avere un appuntamento con (qualcuno)
+
+I got into an argument
+ho avuto una discussione
+
+to be careful; to watch out
+fare attenzione; stare attenti
+
+bad luck; misfortune
+la sfortuna; la disgrazia
+
+again; anew
+di nuovo; nuovamente
+
+in the end; ultimately
+alla fine; in definitiva
+
+to upset; to disrupt
+sconvolgere; turbare
+
+dog pack; hunting dogs
+la muta; i cani da caccia
+
+welfare; social benefits
+il welfare; l'assistenza sociale; i sussidi sociali
+
+polygamous; having more than one spouse
+poligamo
+
+to compare oneself to
+paragonarsi a; confrontarsi con
