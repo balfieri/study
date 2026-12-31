@@ -2713,7 +2713,7 @@ le titre
 million
 le million
 
-rule
+rule; ruler
 la règle
 
 to concentrate; to focus
@@ -8280,7 +8280,7 @@ to burn; to burn out (act, not thing)
 brûler
 
 movie theater
-le cinéma; la salle de cinéma
+le cinéma; le cinè; la salle de cinéma
 
 to rob (a person)
 dérober; voler; attaquer
