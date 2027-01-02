@@ -3049,7 +3049,7 @@ en ce qui concerne
 regarding; in terms of; concerning
 concernant
 
-to suit; to be suitable for; to fit
+to suit; to be suitable for; to fit; to agree; to agree upon
 convenir
 
 in a can
@@ -25069,4 +25069,13 @@ piémontais; du Piémont
 
 to compare oneself to 
 se comparer à
+
+endurance
+l'endurance
+
+to endure
+endurer
+
+overbearing
+autoritaire; dominateur
 
